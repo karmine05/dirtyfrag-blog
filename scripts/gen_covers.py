@@ -14,6 +14,7 @@ POSTS = {
   "amcache-in-sql": ("DFIR · WINDOWS", "The Amcache gap, closed", "Seven SQL tables for live Windows forensics", "#a78bfa", "database"),
   "clickfix-copypaste-fleet-detections": ("THREAT BRIEF", "ClickFix: copy/paste social engineering", "Five-stage attack flow and a Fleet detection pack", "#fb923c", "clipboard"),
   "cve-2026-98432-linux-tcp-uaf-fleet": ("CVE · LINUX KERNEL", "CVE-2026-98432", "TCP use-after-free: find it, mitigate it, auto-remove it", "#f87171", "chip"),
+  "nemesiis-cve-2026-142748": ("CVE · IIS / ASP.NET", "NemesIIS", "Pre-auth IIS RCE: proof, claims, and the wall between", "#fb7185", "radar"),
   "emudhra-ca-compromise-fleet": ("PKI · TRUST STORES", "eMudhra CA key compromise", "Fix the trust stores your browser does not cover", "#fbbf24", "cert"),
   "fleet-kever-agent-upgrade-runbook": ("AI · FLEET MCP", "One agent, one fleet, one reboot", "A kernel KEV wave, driven by MCP and a local LLM", "#22d3ee", "ai"),
   "fleet-mcp-manifesto": ("AI · FLEET MCP", "A Fleet MCP manifesto", "Endpoint risk and threat hunting, in plain English", "#34d399", "chat"),
